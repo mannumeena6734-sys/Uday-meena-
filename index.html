@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Deepak Wadhwa Trader</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#031b0b;
+    color:#fff;
+}
+
+/* HEADER */
+header{
+    min-height:80px;
+    padding:15px 6%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#021407;
+    border-bottom:1px solid #4cff00;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo-icon{
+    font-size:38px;
+}
+
+.logo h2{
+    font-size:22px;
+    line-height:1;
+}
+
+.logo p{
+    color:#8cff3f;
+    font-size:11px;
+    letter-spacing:2px;
+    margin-top:5px;
+}
+
+.telegram-btn{
+    text-decoration:none;
+    color:#071b09;
+    background:#73ff00;
+    padding:13px 22px;
+    border-radius:30px;
+    font-weight:800;
+    box-shadow:0 0 20px rgba(115,255,0,.35);
+    transition:.3s;
+}
+
+.telegram-btn:hover{
+    transform:translateY(-3px);
+    background:#a2ff55;
+}
+
+/* HERO */
+.hero{
+    min-height:650px;
+    padding:70px 6%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:50px;
+    text-align:center;
+    background:
+    radial-gradient(circle at 80% 40%,#155d19 0,#031b0b 45%);
+}
+
+.hero-content{
+    max-width:620px;
+}
+
+.small-title{
+    color:#8cff3f;
+    font-weight:700;
+    letter-spacing:2px;
+    margin-bottom:15px;
+}
+
+.hero h1{
+    font-size:58px;
+    line-height:1.08;
+    margin-bottom:20px;
+}
+
+.hero h1 span{
+    color:#78ff00;
+}
+
+.hero p{
+    color:#d4e8d7;
+    font-size:16px;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.hero-btn{
+    display:inline-block;
+    text-decoration:none;
+    background:#71ff00;
+    color:#071b09;
+    padding:16px 30px;
+    border-radius:8px;
+    font-weight:800;
+    font-size:16px;
+    box-shadow:0 0 25px rgba(113,255,0,.35);
+}
+
+/* FEATURES */
+.features{
+    padding:70px 6%;
+    background:#fff;
+    color:#152018;
+    text-align:center;
+}
+
+.features h2{
+    color:#087018;
+    font-size:34px;
+    margin-bottom:40px;
+}
+
+.cards{
+    max-width:1100px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.card{
+    padding:30px 20px;
+    background:#f4fff1;
+    border:1px solid #c8efbd;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-7px);
+    box-shadow:0 12px 30px rgba(0,100,20,.12);
+}
+
+.card .icon{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.card h3{
+    color:#087018;
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#5b675d;
+    font-size:13px;
+    line-height:1.6;
+}
+
+/* ABOUT */
+.about{
+    padding:70px 6%;
+    background:#031b0b;
+}
+
+.about-box{
+    max-width:1050px;
+    margin:auto;
+    padding:45px;
+    border:1px solid #54d91b;
+    border-radius:20px;
+    background:#062b10;
+    text-align:center;
+}
+
+.about-box h2{
+    color:#7cff00;
+    font-size:32px;
+    margin-bottom:15px;
+}
+
+.about-box p{
+    color:#d1e7d4;
+    line-height:1.8;
+    max-width:800px;
+    margin:auto;
+}
+
+/* CTA */
+.cta{
+    padding:75px 20px;
+    text-align:center;
+    background:
+    linear-gradient(135deg,#073514,#0c6419);
+}
+
+.cta h2{
+    font-size:38px;
+    margin-bottom:12px;
+}
+
+.cta p{
+    color:#d8f0db;
+    margin-bottom:28px;
+}
+
+/* DISCLAIMER */
+.disclaimer{
+    padding:25px 6%;
+    background:#020c05;
+    text-align:center;
+    color:#91a495;
+    font-size:11px;
+    line-height:1.6;
+}
+
+/* FOOTER */
+footer{
+    background:#010803;
+    padding:25px;
+    text-align:center;
+    color:#6f8473;
+    font-size:12px;
+}
+
+/* MOBILE */
+@media(max-width:850px){
+
+    header{
+        padding:14px 5%;
+    }
+
+    .logo h2{
+        font-size:17px;
+    }
+
+    .telegram-btn{
+        padding:10px 13px;
+        font-size:11px;
+    }
+
+    .hero{
+        padding:55px 5%;
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero h1{
+        font-size:40px;
+    }
+
+    .hero p{
+        font-size:14px;
+    }
+
+    .cards{
+        grid-template-columns:1fr;
+    }
+
+    .about-box{
+        padding:30px 20px;
+    }
+
+    .cta h2{
+        font-size:30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+    <div class="logo">
+
+        <div class="logo-icon">📈</div>
+
+        <div>
+            <h2>DEEPAK WADHWA</h2>
+            <p>TRADER</p>
+        </div>
+
+    </div>
+
+    <a href="https://t.me/+kgbfQuTeHZZiZmNl"
+       target="_blank"
+       class="telegram-btn">
+       ✈ JOIN NOW TELEGRAM
+    </a>
+
+</header>
+
+
+<!-- HERO -->
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="small-title">
+            STOCK MARKET • TRADING • EDUCATION
+        </div>
+
+        <h1>
+            Learn The Market.
+            <br>
+            <span>Trade Smarter.</span>
+        </h1>
+
+        <p>
+            Join Deepak Wadhwa Trader for stock-market
+            insights, educational content, market analysis
+            and trading-related updates.
+        </p>
+
+        <a href="https://t.me/+kgbfQuTeHZZiZmNl"
+           target="_blank"
+           class="hero-btn">
+           ✈ JOIN NOW TELEGRAM
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FEATURES -->
+<section class="features">
+
+    <h2>What You'll Find</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <div class="icon">📊</div>
+
+            <h3>Market Analysis</h3>
+
+            <p>
+                Market trends aur analysis se
+                related educational information.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="icon">📈</div>
+
+            <h3>Trading Education</h3>
+
+            <p>
+                Trading concepts aur market
+                learning material.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="icon">🎯</div>
+
+            <h3>Market Updates</h3>
+
+            <p>
+                Important market-related updates
+                aur information.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="icon">🛡️</div>
+
+            <h3>Risk Awareness</h3>
+
+            <p>
+                Responsible trading aur
+                risk-management education.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section class="about">
+
+    <div class="about-box">
+
+        <h2>DEEPAK WADHWA TRADER</h2>
+
+        <p>
+            Stock market ko samajhne, market analysis
+            seekhne aur trading knowledge improve karne
+            ke liye hamare Telegram channel se connect karein.
+        </p>
+
+        <br>
+
+        <a href="https://t.me/+kgbfQuTeHZZiZmNl"
+           target="_blank"
+           class="telegram-btn">
+           ✈ JOIN NOW TELEGRAM
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- CTA -->
+<section class="cta">
+
+    <h2>Stay Connected With The Market</h2>
+
+    <p>
+        Latest updates aur educational content ke liye
+        Telegram channel join karein.
+    </p>
+
+    <a href="https://t.me/+kgbfQuTeHZZiZmNl"
+       target="_blank"
+       class="hero-btn">
+       ✈ JOIN NOW TELEGRAM
+    </a>
+
+</section>
+
+
+<!-- DISCLAIMER -->
+<section class="disclaimer">
+
+    <strong>Risk Disclaimer:</strong>
+
+    Stock market investments are subject to market risks.
+    This page is for educational and informational purposes
+    only and does not guarantee profits or returns.
+    Please make investment decisions according to your
+    own research and risk tolerance.
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    © 2026 Deepak Wadhwa Trader. All Rights Reserved.
+
+</footer>
+
+</body>
+</html>
